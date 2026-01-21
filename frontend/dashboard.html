@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkillBridge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <h1>SkillBridge 🚀</h1>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</header>
+
+
+
+  <section class="grid">
+    <div class="box">
+      <h3>📘 Courses</h3>
+      <p>DSA, Web Dev, AI, ML, Cloud</p>
+    </div>
+
+    <div class="box">
+      <h3>💼 Internship Matching</h3>
+      <p>AI-powered recommendations</p>
+    </div>
+
+    <div class="box">
+      <h3>🤖 AI Chatbot</h3>
+      <p>Ask career & skill questions</p>
+    </div>
+  </section>
+
+  <section class="chat">
+    <h2>Chatbot</h2>
+    <div id="chatBox"></div>
+    <input id="userInput" placeholder="Ask something...">
+    <button onclick="sendMessage()">Send</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

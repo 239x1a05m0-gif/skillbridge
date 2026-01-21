@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Web Development Intern",
+    "company": "Google",
+    "skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "title": "AI/ML Intern",
+    "company": "OpenAI",
+    "skills": ["Python", "ML", "Data Analysis"]
+  },
+  {
+    "title": "Cloud Intern",
+    "company": "Amazon",
+    "skills": ["AWS", "Linux", "Networking"]
+  }
+]
